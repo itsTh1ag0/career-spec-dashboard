@@ -1,21 +1,124 @@
 {
   "name": "Thiago Gusmao",
   "title": "Senior Solutions / Technical Escalation / AI-First Support Engineer",
-  "location": "São Paulo, Brazil (BRT)",
+  "location": "São Paulo, Brazil (BRT / GMT-3)",
+  "current_role": "Product Support Engineer II / L2 (AMER & EU) at Wati",
   "experience_years": 15,
-  "companies": ["Wati", "Gupshup", "Botmaker", "Gi Group / Claro", "HP Enterprise", "Vivo / Telefónica", "Sitel Group"],
-  "markets": ["LATAM (15+ countries)", "AMER", "EMEA"],
-  "languages": ["English", "Portuguese", "Spanish"],
-  "skills_categories": {
-    "AI & Orchestration": ["LLMs", "Agents", "MCP", "RAG", "N8N", "Python"],
-    "Integrations": ["REST", "Webhooks", "WhatsApp Cloud API", "Salesforce", "HubSpot"],
-    "Cloud & Ops": ["AWS", "GCP", "Linux", "Docker", "Git"],
-    "Data": ["SQL", "BigQuery", "Looker", "Grafana"]
+  "dated_tenure_years": 10.0,
+  "employers_count": 7,
+  "employer_hq_countries": ["Hong Kong", "USA", "Argentina", "Italy", "Brazil", "Luxembourg"],
+  "markets": ["Brazil", "Chile", "Mexico", "USA", "Canada", "LATAM", "AMER", "EMEA", "APAC", "Middle East"],
+  "claims": {
+    "markets": "30+",
+    "system_types": "30+",
+    "integrations_businesses": "1000+"
+  },
+  "largest_team_led": 35,
+  "languages": {
+    "Portuguese": "native",
+    "English": "C2",
+    "Spanish": "full professional"
   },
   "key_impacts": [
-    "40% MTTR reduction (N8N + LLM log parser for WhatsApp Cloud API)",
-    "Tier-2/3 escalations across AMER & EU"
+    "~40% MTTR reduction (N8N + LLM log-triage copilot)",
+    "70% less manual log parsing",
+    "42 KCS case docs (33 distinct cases)",
+    "2 POCs"
   ],
-  "compensation_baseline_usd": 4000,
-  "schedule_preference": "BRT 9-5 preferred; EST/CST at higher rate; PST = premium"
+  "compensation": {
+    "current_usd_mo": 3000,
+    "target_usd_mo": 4000,
+    "path": "1500 → 2000 (Gupshup) → 3000 (Wati) → target 4000+",
+    "notes": "Open to PJ/CLT; projects USD 2-5k; available immediately"
+  },
+  "employers": [
+    {
+      "name": "Wati (Clare.AI Ltd)",
+      "hq": "Hong Kong",
+      "staff": "~200-238",
+      "role": "Product Support Engineer II (L2)",
+      "period": "Dec 2025-now",
+      "pay_usd_mo": 3000,
+      "scope": "Tier-2 escalations, RCA, Eng/Product/CSM liaison; SMB to mid-market B2B",
+      "stack": ["Node.js", "MongoDB", "GCP Logs", "REST/webhooks", "Looker Studio", "Claude", "Gemini", "HubSpot", "Zoho", "Shopify", "SFDC", "Zapier", "N8N", "Meta WhatsApp Cloud API", "KCS"],
+      "highlights": ["16k+ customers", "190+ countries", "12B+ msgs", "99.99% uptime"]
+    },
+    {
+      "name": "Gupshup",
+      "hq": "USA (founded India)",
+      "staff": "~792-900",
+      "role": "Technical Solution LATAM (PJ contractor)",
+      "period": "Aug 2023-Feb 2025 (~18 mo)",
+      "pay_usd_mo": 2000,
+      "scope": "LATAM/AMER SPOC, onboarding, co-development; enterprise CDP API",
+      "stack": ["Node.js", "Python", "MySQL", "MongoDB", "REST/SOAP/RPC", "GraphQL", "SFDC", "Zoho", "HubSpot", "Atlassian", "OpenAI", "Azure", "AWS", "K8s", "Docker"]
+    },
+    {
+      "name": "Botmaker",
+      "hq": "Argentina",
+      "staff": "~187-200",
+      "role": "Chatbot API Support / Partnerships Solution",
+      "period": "Oct 2021-Jun 2022",
+      "scope": "API/CRM/webhooks, Google UA/BigQuery/SQL, WhatsApp/FB/IG/Zendesk; client: Mercado Livre"
+    },
+    {
+      "name": "Gi Group",
+      "hq": "Italy",
+      "staff": "8k+",
+      "role": "Telecommunications Specialist",
+      "period": "Dec 2016-Nov 2019",
+      "scope": "Claro, Embratel, ULTRA, JBS, TIVIT"
+    },
+    {
+      "name": "HP",
+      "hq": "USA",
+      "staff": "~55k (HP Inc)",
+      "role": "IT System Analyst",
+      "period": "Dec 2014-Oct 2015",
+      "scope": "L3 focal point for 3 VIP teams; incident mgmt, RCA, ITIL; Americas/Europe/Asia/ME"
+    },
+    {
+      "name": "Vivo (Telefonica Brasil)",
+      "hq": "Brazil",
+      "staff": "~32k",
+      "role": "Infrastructure Analyst",
+      "period": "Jan 2013-Oct 2014",
+      "scope": "Data center/NOC, Windows Server, Exchange, AD, AS-400; clients Itau, Bradesco"
+    },
+    {
+      "name": "Sitel (Foundever) for Dell",
+      "hq": "Luxembourg",
+      "staff": "~130k",
+      "role": "Support Tech Lead",
+      "period": "Dec 2010-Dec 2011",
+      "scope": "Led 35+; CRM/ERP, SQL/PHP, PowerShell, KPIs/OKRs; Dell, Alienware; South America/US/Canada"
+    }
+  ],
+  "skills": {
+    "AI": ["Claude", "Gemini", "GPT", "MCP", "RAG", "N8N", "agents"],
+    "Dev": ["Node.js", "Python", "Bash", "Java", "SQL", "Git", "Linux"],
+    "Cloud/Ops": ["AWS", "GCP", "Azure", "K8s", "Docker", "Terraform", "Ansible", "CI/CD"],
+    "Data/Obs": ["MySQL", "MongoDB", "BigQuery", "Snowflake", "Databricks", "Looker", "Tableau", "Grafana", "Splunk", "Sentry"],
+    "APIs": ["REST", "SOAP", "RPC", "GraphQL", "webhooks", "Postman", "Meta Cloud API"],
+    "SaaS": ["SFDC", "HubSpot", "Zoho", "Shopify", "Zendesk", "Zapier", "ActiveCampaign"],
+    "Practices": ["Tier 2/3", "RCA", "KCS", "ITIL", "Scrum/Kanban"],
+    "Mobile": ["SDK integrations", "PWAs in AIaaS/SaaS"]
+  },
+  "education": [
+    "Cruzeiro do Sul, Analysis & Systems Dev, associate degree (incomplete), Jan 2021-Jun 2022",
+    "DevOps-Directive (2025), Udemy JS, DevDojo Java, Caelum Front-End"
+  ],
+  "pipeline_snapshot": {
+    "period": "Nov 19-Dec 3, 2026",
+    "roles_tracked": 151,
+    "companies": 96,
+    "skipped": 129,
+    "applied": 11,
+    "for_you": 7,
+    "drafted": 4,
+    "interviews": ["Bruntwork", "Nexton/Snappt"],
+    "latam_eligibility": {"yes": 45, "brazil_only": 26, "no": 66},
+    "avg_fit": 4.5
+  },
+  "schedule_preference": "BRT 9-5 preferred; EST/CST at higher rate; PST = premium; weekend only at $4k"
 }
