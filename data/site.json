@@ -1,0 +1,136 @@
+{
+  "_about": "Presentation config for index.html. Text and number values are not stored here; they are read from metrics.json, layout.json and companies.json via the references below.",
+  "eyebrow": "Career Spec",
+  "tagline_from": "metrics.title",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/thiagosilvagusmao/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "WhatsApp",
+      "url": "https://wa.me/+5511983961209",
+      "icon": "whatsapp"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/itsTh1ag0",
+      "icon": "github"
+    },
+    {
+      "label": "Repo",
+      "url": "https://github.com/itsTh1ag0/career-spec-dashboard",
+      "icon": "code"
+    },
+    {
+      "label": "Hiring Details",
+      "url": "https://docs.google.com/document/d/1YE9fmctmlOF5xy65US1gf1T3iE_RXYsAE6aOBvNrwHw/edit?usp=sharing",
+      "icon": "doc"
+    },
+    {
+      "label": "Book a call",
+      "url": "https://calendly.com/tgusmao01/30min",
+      "icon": "calendar"
+    },
+    {
+      "label": "Share",
+      "action": "share",
+      "icon": "share"
+    }
+  ],
+  "language_codes": {
+    "English": "EN",
+    "Portuguese": "PT",
+    "Spanish": "ES"
+  },
+  "company_short": {
+    "sitel_foundever": "Sitel · Foundever",
+    "vivo": "Vivo",
+    "hp": "HP",
+    "gi_group": "Gi Group",
+    "botmaker": "Botmaker",
+    "gupshup": "Gupshup",
+    "wati": "Wati",
+    "_independent": "Independent"
+  },
+  "columns": {
+    "foundational": {
+      "heading": "Enterprise foundations",
+      "highlights": [
+        {
+          "image": "assets/macbook-layout.jpeg",
+          "metric": "role:0:0",
+          "foot": "role:0:regions",
+          "company": "role:0"
+        },
+        {
+          "image": "assets/iphone_layout-2.jpeg",
+          "metric": "role:2:0",
+          "foot": "role:2:regions",
+          "company": "role:2"
+        }
+      ],
+      "tech_label": "Classic stack",
+      "tech_shape": "square",
+      "tech": [
+        "crm",
+        "salesforce",
+        "sql",
+        "php",
+        "powershell",
+        "windows",
+        "itil"
+      ]
+    },
+    "modern": {
+      "heading": "SaaS · AIaaS · AI automation",
+      "highlights": [
+        {
+          "image": "assets/iphone_layout.jpeg",
+          "metric": "impact:0",
+          "foot": "impact:1"
+        },
+        {
+          "image": "assets/airpod_layout.jpeg",
+          "metric": "impact:2",
+          "foot": "impact:3"
+        }
+      ],
+      "tech_label": "Modern stack",
+      "tech_shape": "circle",
+      "tech": [
+        "mcp",
+        "rag",
+        "agents",
+        "n8n",
+        "claude",
+        "google-gemini",
+        "zapier",
+        "whatsapp",
+        "nodejs",
+        "mongodb",
+        "rest-api"
+      ]
+    }
+  },
+  "invert_on_dark": [
+    "agents",
+    "crm",
+    "itil",
+    "mcp",
+    "openai",
+    "rag",
+    "rest-api",
+    "sql",
+    "webhooks",
+    "anthropic",
+    "cursor",
+    "sentry",
+    "zendesk",
+    "tiktok"
+  ],
+  "skipped_assets": {
+    "assets/vision-pro_style-dashboard_stats-specs_inner_template.jpeg": "Finance dashboard mockup with dollar figures; would read as data, so not shown."
+  }
+}

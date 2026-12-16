@@ -28,7 +28,10 @@
           "url": "https://www.wati.io/about-us/"
         }
       ],
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-16",
+      "employees_display": "201–500",
+      "hq_display": "Hong Kong",
+      "employees_display_note": "LinkedIn band"
     },
     "gupshup": {
       "name": "Gupshup",
@@ -51,7 +54,10 @@
           "url": "https://www.gupshup.ai/about-us"
         }
       ],
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-16",
+      "employees_display": "1,001–5,000",
+      "hq_display": "San Francisco",
+      "employees_display_note": "LinkedIn band"
     },
     "botmaker": {
       "name": "Botmaker",
@@ -78,7 +84,10 @@
           "url": "https://www.cronista.com/apertura/empresas/dos-exgoogle-crearon-una-plataforma-de-chatbots-y-consiguieron-superar-las-respuestas-automaticas/"
         }
       ],
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-16",
+      "employees_display": "51–200",
+      "hq_display": "Buenos Aires",
+      "employees_display_note": "LinkedIn band"
     },
     "gi_group": {
       "name": "Gi Group (Gi Group Holding)",
@@ -96,7 +105,10 @@
           "url": "https://www.linkedin.com/company/gi-group-holding"
         }
       ],
-      "as_of": "2025 company profile; LinkedIn checked 2026-12-16"
+      "as_of": "2025 company profile; LinkedIn checked 2026-12-16",
+      "employees_display": "8,000+",
+      "hq_display": "Milan",
+      "employees_display_note": "2025 company profile"
     },
     "hp": {
       "name": "HP",
@@ -115,7 +127,10 @@
           "url": "https://en.wikipedia.org/wiki/Hewlett_Packard_Enterprise"
         }
       ],
-      "as_of": "2025 figures; checked 2026-12-16"
+      "as_of": "2025 figures; checked 2026-12-16",
+      "employees_display": "~55k–67k",
+      "hq_display": "Palo Alto",
+      "employees_display_note": "HP Inc. ~55k · HPE ~67k (2025)"
     },
     "vivo": {
       "name": "Vivo (Telefônica Brasil)",
@@ -134,7 +149,10 @@
           "url": "https://stockanalysis.com/quote/bvmf/VIVT3/employees/"
         }
       ],
-      "as_of": "2025-12-31"
+      "as_of": "2025-12-31",
+      "employees_display": "35,010",
+      "hq_display": "São Paulo",
+      "employees_display_note": "Dec 31, 2025"
     },
     "sitel_foundever": {
       "name": "Sitel Group (now Foundever)",
@@ -152,7 +170,11 @@
           "url": "https://www.linkedin.com/company/foundever"
         }
       ],
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-16",
+      "employees_display": "~150k–170k",
+      "hq_display": "Luxembourg",
+      "employees_display_note": "LinkedIn 150k · Wikipedia 170k"
     }
-  }
+  },
+  "_display_note": "employees_display / hq_display are short labels for the dashboard, condensed from the sourced employees / hq fields above (no new figures)."
 }
