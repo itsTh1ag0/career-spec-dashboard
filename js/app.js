@@ -108,7 +108,7 @@
       h += '<div class="highlights">' + (cfg.highlights || []).map(function (hl) {
         var m = resolve(hl.metric, c), f = hl.foot ? resolve(hl.foot, c) : null;
         return '<article class="card hl"' + (m.source ? ' title="Source: ' + esc(m.source) + '"' : "") + '>' +
-          '<div class="strip" style="background-image:url(\'' + esc(hl.image) + '\')" role="img" aria-label="Device collage"></div>' +
+          '<div class="strip" style="background-image:url(\'' + esc(hl.image) + '\')" role="img" aria-label="' + esc(hl.image_alt || '') + '"></div>' +
           '<div class="body"><div class="big">' + esc(m.value) + '</div><div class="what">' + esc(m.label) + "</div>" +
           (m.detail ? '<div class="detail">' + esc(m.detail) + "</div>" : "") +
           (f ? '<div class="ft">' + (f.value ? "<b>" + esc(f.value) + "</b>" : "") + "<span>" + esc(f.label) + "</span></div>" : "") +

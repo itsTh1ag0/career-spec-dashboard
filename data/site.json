@@ -59,16 +59,18 @@
       "heading": "Enterprise foundations",
       "highlights": [
         {
-          "image": "assets/macbook-layout.jpeg",
+          "image": "assets/banners/sitel-foundever.webp",
           "metric": "role:0:0",
           "foot": "role:0:regions",
-          "company": "role:0"
+          "company": "role:0",
+          "image_alt": "Sitel group and Foundever logos with headset, chat and globe glyphs"
         },
         {
-          "image": "assets/iphone_layout-2.jpeg",
+          "image": "assets/banners/hp.webp",
           "metric": "role:2:0",
           "foot": "role:2:regions",
-          "company": "role:2"
+          "company": "role:2",
+          "image_alt": "HP logo with server rack, laptop, ticket and support glyphs"
         }
       ],
       "tech_label": "Classic stack",
@@ -87,14 +89,16 @@
       "heading": "SaaS · AIaaS · AI automation",
       "highlights": [
         {
-          "image": "assets/iphone_layout.jpeg",
+          "image": "assets/banners/mttr.webp",
           "metric": "impact:0",
-          "foot": "impact:1"
+          "foot": "impact:1",
+          "image_alt": "n8n logo with log lines, workflow nodes and AI glyphs"
         },
         {
-          "image": "assets/airpod_layout.jpeg",
+          "image": "assets/banners/kcs.webp",
           "metric": "impact:2",
-          "foot": "impact:3"
+          "foot": "impact:3",
+          "image_alt": "Knowledge-base document, search and case glyphs with small Wati, Gupshup and Botmaker logos"
         }
       ],
       "tech_label": "Modern stack",
@@ -130,7 +134,5 @@
     "zendesk",
     "tiktok"
   ],
-  "skipped_assets": {
-    "assets/vision-pro_style-dashboard_stats-specs_inner_template.jpeg": "Finance dashboard mockup with dollar figures; would read as data, so not shown."
-  }
+  "_unused_assets_note": "The older Apple device collage JPEGs in assets/ are no longer used anywhere on the page (card strips use assets/banners/* since Dec 16, 2026). See docs/ASSETS.md."
 }

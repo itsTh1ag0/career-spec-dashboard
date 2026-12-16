@@ -596,14 +596,13 @@
     ]
   },
   "backgrounds": {
-    "reuse": [
-      "assets/airpod_layout.jpeg",
-      "assets/iphone_layout.jpeg",
-      "assets/iphone_layout-2.jpeg",
-      "assets/macbook-layout.jpeg",
-      "assets/vision-pro_style-dashboard_stats-specs_inner_template.jpeg"
-    ],
-    "note": "Existing device-frame images reused; no new background images added."
+    "card_strips": {
+      "sitel_foundever": "assets/banners/sitel-foundever.webp",
+      "hp": "assets/banners/hp.webp",
+      "mttr": "assets/banners/mttr.webp",
+      "kcs": "assets/banners/kcs.webp"
+    },
+    "note": "Card banner strips (Dec 16, 2026) are company/topic mosaics in assets/banners/; the page reads them from data/site.json. The older Apple device collage JPEGs are no longer used."
   },
   "excluded": [
     "Compensation figures (not needed for the showcase).",
