@@ -28,3 +28,12 @@ Prepared Dec 16, 2026 (BRT). Local commits only; nothing pushed.
 - OpenAI, Salesforce, PowerShell, Windows, Azure and AWS are not on Simple Icons; the last five come from Devicon, and OpenAI uses a neutral monogram.
 - Icons are brand-colored as published; recolor with CSS if a monochrome look is wanted.
 - No end-client or customer names, compensation, or credentials are included.
+
+## Dashboard (Dec 16, 2026)
+- Live page: https://itsth1ag0.github.io/career-spec-dashboard/ (GitHub Pages, main / root).
+- `data/site.json`: presentation config only (header links, featured metrics by reference, featured tech ids, card images, icons to invert on dark).
+- `data/companies.json`: added `employees_display`, `hq_display` and `employees_display_note`, short labels condensed from the sourced fields (no new figures).
+- Salesforce is shown in the left "Classic stack" row as requested; no metric is attached to it (sources tie SFDC to Gupshup/Wati).
+- Device collages used as card strips: macbook-layout, iphone_layout-2, iphone_layout, airpod_layout. Not used: vision-pro_style-dashboard_stats-specs_inner_template.jpeg (finance mockup with dollar figures would read as data).
+- `assets/og-image.png`: social preview, a screenshot of the page.
+- Not shown: compensation, the unverified "1000+ / 30+" About claims, customer names, pipeline stats.

@@ -2,6 +2,10 @@
 
 Single-page Apple Spec-style career showcase.
 
+**Live:** https://itsth1ag0.github.io/career-spec-dashboard/
+
+**How it works:** plain static `index.html` + `css/style.css` + `js/app.js` (no build step), served by GitHub Pages from `main` / root. Every figure is rendered at load time from `data/metrics.json`, `data/layout.json` and `data/companies.json`; `data/site.json` holds only presentation config (links, which metrics/tech to feature, images). Edit the JSON and push to update the page.
+
 **Goals**
 - A) Embed / showcase on LinkedIn profile
 - B) Shareable URL/artifact for recruiters → "Wow moment" during interviews
