@@ -13,7 +13,7 @@ Single-page Apple Spec-style career showcase.
 **Style**
 - Apple product Spec sheet / device presentation aesthetic
 - Clean, premium, metrics-focused (not resume dump)
-- Device mockup (iPhone / Mac / multi-device) framing the dashboard
+- Device mockup (iPhone / Mac / multi-device) framing the dashboard (original idea; the live page now uses company/topic banner strips, see docs/ASSETS.md)
 
 **Core Metrics to Surface** (editable data layer)
 - Years of experience / roles

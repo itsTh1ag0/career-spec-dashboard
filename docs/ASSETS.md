@@ -7,7 +7,7 @@ Prepared Dec 16, 2026 (BRT). Local commits only; nothing pushed.
 - `data/companies.json`: public HQ, approximate headcount and scale for Wati, Gupshup, Botmaker, Gi Group, HP, Vivo (Telefônica Brasil) and Sitel/Foundever, each fact with a source URL and as-of date.
 - `data/layout.json`: split layout config. Left "Foundational" (Sitel, Vivo, HP, Gi Group; Dec 2010 - Nov 2019) and right "Modern" (Botmaker, Gupshup, Wati, Independent; Oct 2021 - present). Each role has title, dates, `company_ref` into companies.json, tech ids, and metrics with a `source` field.
 - `data/metrics.json`: unchanged.
-- Backgrounds: the five existing device-frame JPEGs in `assets/` are reused (`layout.json` > `backgrounds`). No new background images were added; none with a clearly free license added value.
+- Backgrounds (superseded, see Card banners below): the five existing device-frame JPEGs in `assets/` were reused (`layout.json` > `backgrounds`). No new background images were added; none with a clearly free license added value.
 
 ## Sources of truth
 - `data/metrics.json`
@@ -34,6 +34,13 @@ Prepared Dec 16, 2026 (BRT). Local commits only; nothing pushed.
 - `data/site.json`: presentation config only (header links, featured metrics by reference, featured tech ids, card images, icons to invert on dark).
 - `data/companies.json`: added `employees_display`, `hq_display` and `employees_display_note`, short labels condensed from the sourced fields (no new figures).
 - Salesforce is shown in the left "Classic stack" row as requested; no metric is attached to it (sources tie SFDC to Gupshup/Wati).
-- Device collages used as card strips: macbook-layout, iphone_layout-2, iphone_layout, airpod_layout. Not used: vision-pro_style-dashboard_stats-specs_inner_template.jpeg (finance mockup with dollar figures would read as data).
+- Card strips (updated Dec 16, 2026): company/topic banners in `assets/banners/` replace the Apple device collages. The five Apple collage JPEGs in `assets/` (airpod_layout, iphone_layout, iphone_layout-2, macbook-layout, vision-pro_style-dashboard_stats-specs_inner_template) are no longer used anywhere on the page; they are kept in the repo only.
 - `assets/og-image.png`: social preview, a screenshot of the page.
 - Not shown: compensation, the unverified "1000+ / 30+" About claims, customer names, pipeline stats.
+
+## Card banners (Dec 16, 2026)
+- `assets/banners/sitel-foundever.webp|jpg`, `hp.webp|jpg`, `mttr.webp|jpg`, `kcs.webp|jpg` (760x108). Dark mosaic tiles with rounded corners and subtle brand-color glows, same strip size and gradient fade as before.
+- Referenced from `data/site.json` (`columns.*.highlights[].image`, with `image_alt`). `layout.json` > `backgrounds` lists them too.
+- Sources and trademark notes: `assets/banners/CREDITS.md`.
+- `assets/og-image.png` regenerated from the page with the new banners.
+- Unused: the five Apple device collage JPEGs in `assets/` (kept, not referenced by the page, CSS or JSON).
