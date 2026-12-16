@@ -22,7 +22,7 @@ Single-page Apple Spec-style career showcase.
 - Skills & tools count / categories
 - Co-workers / team sizes (approx)
 - Key impact numbers (MTTR reduction, escalations handled, etc.)
-- Languages, timezones, compensation baselines
+- Languages and timezones
 
 **Tech Direction** (to be refined)
 - Single page: HTML/CSS/JS or lightweight Next.js / Astro
@@ -33,9 +33,7 @@ Single-page Apple Spec-style career showcase.
 **Shared Context**
 - Engineering Workstyle & Job Analysis docs in Google Drive
 - Crosswalk: careertaskforce
-- Compensation baseline: $4k USD/mo (flexible by schedule)
 
 **Next**
-- Flesh out metrics data
-- Build device frame + dashboard UI
+- Keep data/*.json current as roles and metrics change
 - Iterate with commits
