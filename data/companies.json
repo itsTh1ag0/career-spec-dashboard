@@ -1,0 +1,158 @@
+{
+  "_about": "Public company facts for the employers in data/metrics.json. Headcounts are approximate and vary by source; each figure lists its source URL and as-of date. Checked Dec 16, 2026. No end-client or customer names are included.",
+  "checked_on": "2026-12-16",
+  "companies": {
+    "wati": {
+      "name": "Wati",
+      "legal_entity": "Clare.AI Limited (Hong Kong)",
+      "hq": "Hong Kong (registered office, Tsim Sha Tsui, Kowloon)",
+      "hq_note": "Wati's LinkedIn page lists Kuala Lumpur, Malaysia as headquarters.",
+      "employees": "approx. 201-500 (LinkedIn company-size band)",
+      "employees_approx": true,
+      "scale": "AI-powered customer engagement platform built on the WhatsApp Business API; trusted by over 16,000 customers across 190+ countries.",
+      "sources": [
+        {
+          "fact": "legal entity and registered office in Hong Kong",
+          "url": "https://www.wati.io/legal-notice/"
+        },
+        {
+          "fact": "HQ Hong Kong",
+          "url": "https://www.cbinsights.com/company/wati"
+        },
+        {
+          "fact": "company size 201-500; HQ listed as Kuala Lumpur",
+          "url": "https://in.linkedin.com/company/watiglobal"
+        },
+        {
+          "fact": "16,000+ customers, 190+ countries",
+          "url": "https://www.wati.io/about-us/"
+        }
+      ],
+      "as_of": "2026-12-16"
+    },
+    "gupshup": {
+      "name": "Gupshup",
+      "hq": "San Francisco, California, USA",
+      "hq_note": "Wikipedia infobox says San Francisco; the article text says Cupertino, California. Founded in India in 2004.",
+      "employees": "approx. 1,001-5,000 (LinkedIn company-size band)",
+      "employees_approx": true,
+      "scale": "Conversational AI agents / messaging platform: 50,000+ businesses supported since 2014, 130+ countries, 120 billion conversations powered annually.",
+      "sources": [
+        {
+          "fact": "company size 1,001-5,000; HQ San Francisco",
+          "url": "https://www.linkedin.com/company/gupshup"
+        },
+        {
+          "fact": "HQ San Francisco / Cupertino; founded 2004 in India",
+          "url": "https://en.wikipedia.org/wiki/Gupshup"
+        },
+        {
+          "fact": "50,000+ businesses, 130+ countries, 120B conversations annually",
+          "url": "https://www.gupshup.ai/about-us"
+        }
+      ],
+      "as_of": "2026-12-16"
+    },
+    "botmaker": {
+      "name": "Botmaker",
+      "hq": "Buenos Aires, Argentina",
+      "hq_note": "CB Insights lists Buenos Aires; Botmaker's LinkedIn page lists Miami, Florida as headquarters.",
+      "employees": "approx. 51-200 (LinkedIn company-size band)",
+      "employees_approx": true,
+      "scale": "Conversational AI / chatbot and agent platform; present in Brazil, Argentina, Colombia, Mexico, the US and more than 40 countries; offices in Argentina, Brazil, Colombia, Mexico and the US.",
+      "sources": [
+        {
+          "fact": "HQ Buenos Aires, founded 2016",
+          "url": "https://www.cbinsights.com/company/botmaker"
+        },
+        {
+          "fact": "company size 51-200; HQ listed as Miami, Florida",
+          "url": "https://www.linkedin.com/company/botmaker"
+        },
+        {
+          "fact": "presence in 40+ countries",
+          "url": "https://www.botmaker.com/en/about-us"
+        },
+        {
+          "fact": "offices in Argentina, Brazil, Colombia, Mexico and the US",
+          "url": "https://www.cronista.com/apertura/empresas/dos-exgoogle-crearon-una-plataforma-de-chatbots-y-consiguieron-superar-las-respuestas-automaticas/"
+        }
+      ],
+      "as_of": "2026-12-16"
+    },
+    "gi_group": {
+      "name": "Gi Group (Gi Group Holding)",
+      "hq": "Milan, Italy",
+      "employees": "8,000+ (company 2025 profile); LinkedIn band 5,001-10,000",
+      "employees_approx": true,
+      "scale": "Global HR services / staffing group: direct presence in 37 countries, 700+ branches and offices, 27,000+ clients.",
+      "sources": [
+        {
+          "fact": "8,000+ employees, 37 countries, 700+ branches, 27,000+ clients",
+          "url": "https://www.gigroupholding.com/portugal/wp-content/uploads/sites/10/2025/07/GiGroupHolding-2025-Company-Profile.pdf"
+        },
+        {
+          "fact": "HQ Milan; company size 5,001-10,000",
+          "url": "https://www.linkedin.com/company/gi-group-holding"
+        }
+      ],
+      "as_of": "2025 company profile; LinkedIn checked 2026-12-16"
+    },
+    "hp": {
+      "name": "HP",
+      "hq": "Palo Alto, California, USA",
+      "hq_note": "Thiago worked at HP Dec 2014 - Oct 2015, before Hewlett-Packard split (Nov 1, 2015) into HP Inc. (Palo Alto) and Hewlett Packard Enterprise (Spring, Houston, TX). Which entity/line he supported is not stated; the resume calls it \"HP Enterprise\".",
+      "employees": "HP Inc.: approx. 55,000 (2025); Hewlett Packard Enterprise: approx. 67,000 (2025)",
+      "employees_approx": true,
+      "scale": "Global IT company (PCs, printers and related services at HP Inc.; enterprise IT at HPE).",
+      "sources": [
+        {
+          "fact": "HP Inc. HQ Palo Alto; c. 55,000 employees (2025)",
+          "url": "https://en.wikipedia.org/wiki/HP_Inc."
+        },
+        {
+          "fact": "HPE HQ Spring, Houston; 67,000 employees (2025)",
+          "url": "https://en.wikipedia.org/wiki/Hewlett_Packard_Enterprise"
+        }
+      ],
+      "as_of": "2025 figures; checked 2026-12-16"
+    },
+    "vivo": {
+      "name": "Vivo (Telefônica Brasil)",
+      "hq": "São Paulo, Brazil",
+      "employees": "35,010 (Dec 31, 2025, Telefônica Brasil)",
+      "employees_approx": true,
+      "employees_note": "Wikipedia lists 32,551 employees for 2021; the Dec 3 metrics dossier recorded 32,195 for Dec 2025. Sources differ.",
+      "scale": "Telecommunications operator, brand of Telefônica Brasil.",
+      "sources": [
+        {
+          "fact": "HQ São Paulo; 2021 employee figures",
+          "url": "https://en.wikipedia.org/wiki/Vivo_(telecommunications_company)"
+        },
+        {
+          "fact": "35,010 employees as of Dec 31, 2025",
+          "url": "https://stockanalysis.com/quote/bvmf/VIVT3/employees/"
+        }
+      ],
+      "as_of": "2025-12-31"
+    },
+    "sitel_foundever": {
+      "name": "Sitel Group (now Foundever)",
+      "hq": "Luxembourg City, Luxembourg (legal HQ); LinkedIn lists Miami, FL",
+      "employees": "approx. 170,000 (Wikipedia); Foundever's LinkedIn says 150,000 people across 45+ countries",
+      "employees_approx": true,
+      "scale": "Customer experience / business process outsourcing; Sitel and Sykes merged to form Foundever in March 2023.",
+      "sources": [
+        {
+          "fact": "HQ Luxembourg City; 170,000 employees; formerly Sitel; rebrand 2023",
+          "url": "https://en.wikipedia.org/wiki/Foundever"
+        },
+        {
+          "fact": "150,000 people across 45+ countries; HQ listed Miami, FL",
+          "url": "https://www.linkedin.com/company/foundever"
+        }
+      ],
+      "as_of": "2026-12-16"
+    }
+  }
+}
