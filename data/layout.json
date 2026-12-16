@@ -1,0 +1,613 @@
+{
+  "_about": "Split layout config for the Apple Spec-style one-page career showcase. Extends data/metrics.json (unchanged). Roles, dates and tech come from the Career Master doc; metrics are copied verbatim from data/metrics.json or the Master doc, each with a source field. Company facts live in data/companies.json (company_ref). No end-client or customer names are included.",
+  "profile": {
+    "name": "Thiago Gusmao",
+    "title": "Senior Solutions / Technical Escalation / AI-First Support Engineer",
+    "location": "São Paulo, Brazil (BRT)",
+    "experience_years": 15,
+    "experience_years_display": "almost 15 years",
+    "languages": [
+      "English",
+      "Portuguese",
+      "Spanish"
+    ],
+    "markets": [
+      "LATAM (15+ countries)",
+      "AMER",
+      "EMEA"
+    ],
+    "source": {
+      "name": "data/metrics.json",
+      "title": "data/metrics.json",
+      "location": "data/metrics.json",
+      "experience_years": "data/metrics.json",
+      "experience_years_display": "Career Master doc, section 11 (\"almost 15 years\")",
+      "languages": "data/metrics.json",
+      "markets": "data/metrics.json"
+    }
+  },
+  "layout": {
+    "type": "split",
+    "columns": [
+      {
+        "side": "left",
+        "id": "foundational",
+        "label": "Foundational",
+        "period": "Dec 2010 - Nov 2019",
+        "summary": "Pre-Botmaker: enterprise support, data center, IT service management and telecom for large corporate accounts.",
+        "theme": [
+          "Classic enterprise tech",
+          "CRM",
+          "SFDC",
+          "SQL",
+          "PHP",
+          "PowerShell",
+          "Windows",
+          "ITIL"
+        ],
+        "tech": [
+          {
+            "id": "crm",
+            "label": "CRM",
+            "icon": "assets/icons/crm.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Sitel \"Managed CRM/ERP systems\"; HP \"IBM CRM\""
+          },
+          {
+            "id": "sql",
+            "label": "SQL",
+            "icon": "assets/icons/sql.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Sitel \"web applications (SQL/PHP)\""
+          },
+          {
+            "id": "php",
+            "label": "PHP",
+            "icon": "assets/icons/php.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Sitel \"web applications (SQL/PHP)\""
+          },
+          {
+            "id": "powershell",
+            "label": "PowerShell",
+            "icon": "assets/icons/powershell.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Sitel \"database tools with PowerShell\""
+          },
+          {
+            "id": "windows",
+            "label": "Windows Server",
+            "icon": "assets/icons/windows.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Vivo \"Administered corporate server resources: Windows Server, Exchange and mobile.\""
+          },
+          {
+            "id": "itil",
+            "label": "ITIL / ITSM",
+            "icon": "assets/icons/itil.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): HP \"Validated ITSM adherence (ITIL) and redesigned procedures.\""
+          }
+        ],
+        "theme_gaps": [
+          "SFDC (Salesforce) is listed in the left-column brief but the sources only tie Salesforce/SFDC to the modern roles (Gupshup, Wati), so it is placed on the right."
+        ],
+        "roles": [
+          {
+            "company": "Sitel Group (now Foundever)",
+            "company_ref": "sitel_foundever",
+            "title": "Support Tech Lead",
+            "start": "2010-12",
+            "end": "2011-12",
+            "dates_display": "Dec 2010 - Dec 2011",
+            "summary": "Led a support team of over 35 people at Sitel, covering South America, the USA and Canada.",
+            "tech": [
+              "crm",
+              "sql",
+              "php",
+              "powershell"
+            ],
+            "metrics": [
+              {
+                "value": "35+",
+                "label": "people in the support team led",
+                "display": "Led a support team of over 35 people",
+                "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text); Career Metrics Dossier (Drive backup 1pIWlr...md, Dec 3, 2026) section 2.7"
+              }
+            ],
+            "regions": [
+              "South America",
+              "USA",
+              "Canada"
+            ],
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+          },
+          {
+            "company": "Vivo (Telefônica Brasil)",
+            "company_ref": "vivo",
+            "title": "Infrastructure Analyst",
+            "start": "2013-01",
+            "end": "2014-10",
+            "dates_display": "Jan 2013 - Oct 2014",
+            "summary": "Data center team: changes and monitoring across servers, MDM and the NOC.",
+            "tech": [
+              "windows"
+            ],
+            "other_tech": [
+              "Exchange",
+              "SharePoint",
+              "Active Directory",
+              "AS-400",
+              "DHCP",
+              "DNS",
+              "TCP/IP",
+              "GPO"
+            ],
+            "metrics": [],
+            "regions": [
+              "Brazil",
+              "Chile",
+              "Mexico",
+              "USA"
+            ],
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+          },
+          {
+            "company": "HP",
+            "company_ref": "hp",
+            "title": "Information Technology System Analyst",
+            "start": "2014-12",
+            "end": "2015-10",
+            "dates_display": "Dec 2014 - Oct 2015",
+            "summary": "Third-level focal point for three VIP support teams (local, remote and field); critical incident management with root-cause analysis.",
+            "tech": [
+              "crm",
+              "itil"
+            ],
+            "other_tech": [
+              "IBM CRM",
+              "Cisco NT",
+              "BI ERP",
+              "HP WRK"
+            ],
+            "metrics": [
+              {
+                "value": "3",
+                "label": "VIP support teams (local, remote, field) as third-level focal point",
+                "display": "Third-level focal point for three VIP support teams",
+                "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+              }
+            ],
+            "regions": [
+              "Americas",
+              "Europe",
+              "Asia",
+              "Middle East"
+            ],
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+          },
+          {
+            "company": "Gi Group",
+            "company_ref": "gi_group",
+            "title": "Telecommunications Specialist",
+            "start": "2016-12",
+            "end": "2019-11",
+            "dates_display": "Dec 2016 - Nov 2019",
+            "summary": "Business and BI-oriented telecom support to large corporate customers; implementation and delivery of network systems.",
+            "tech": [],
+            "other_tech": [
+              "Network systems",
+              "BI",
+              "Managed services (voice/data, cloud storage)"
+            ],
+            "metrics": [],
+            "regions": [
+              "Global"
+            ],
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "id": "modern",
+        "label": "Modern",
+        "period": "Oct 2021 - present",
+        "summary": "Botmaker to Gupshup to Wati plus independent consulting: SaaS/AIaaS, multi-SaaS integrations, generative AI, MCP, RAG, agents and n8n.",
+        "theme": [
+          "SaaS/AIaaS",
+          "Multi-SaaS integrations",
+          "Generative AI",
+          "MCP",
+          "RAG",
+          "Agents",
+          "n8n"
+        ],
+        "tech": [
+          {
+            "id": "nodejs",
+            "label": "Node.js",
+            "icon": "assets/icons/nodejs.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati, Gupshup, Independent"
+          },
+          {
+            "id": "javascript",
+            "label": "JavaScript",
+            "icon": "assets/icons/javascript.svg",
+            "source": "data/metrics.json skills_categories (Node.js/JS)"
+          },
+          {
+            "id": "python",
+            "label": "Python",
+            "icon": "assets/icons/python.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Gupshup \"Python 3\"; Independent \"Python\""
+          },
+          {
+            "id": "mongodb",
+            "label": "MongoDB",
+            "icon": "assets/icons/mongodb.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Botmaker, Gupshup, Wati, Independent"
+          },
+          {
+            "id": "mysql",
+            "label": "MySQL / SQL",
+            "icon": "assets/icons/mysql.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Gupshup \"MySQL\"; Botmaker \"SQL\""
+          },
+          {
+            "id": "sql",
+            "label": "SQL",
+            "icon": "assets/icons/sql.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Botmaker, Gupshup, Independent"
+          },
+          {
+            "id": "rest-api",
+            "label": "REST APIs",
+            "icon": "assets/icons/rest-api.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Botmaker, Gupshup, Wati, Independent"
+          },
+          {
+            "id": "webhooks",
+            "label": "Webhooks",
+            "icon": "assets/icons/webhooks.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Botmaker, Wati, Independent"
+          },
+          {
+            "id": "whatsapp",
+            "label": "WhatsApp Cloud API",
+            "icon": "assets/icons/whatsapp.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati \"Meta WhatsApp Cloud API flows\""
+          },
+          {
+            "id": "meta",
+            "label": "Meta",
+            "icon": "assets/icons/meta.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Gupshup \"Meta ... messaging suites\"; Wati"
+          },
+          {
+            "id": "salesforce",
+            "label": "Salesforce (SFDC)",
+            "icon": "assets/icons/salesforce.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Gupshup, Wati"
+          },
+          {
+            "id": "hubspot",
+            "label": "HubSpot",
+            "icon": "assets/icons/hubspot.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Gupshup, Wati"
+          },
+          {
+            "id": "zoho",
+            "label": "Zoho",
+            "icon": "assets/icons/zoho.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Gupshup, Wati"
+          },
+          {
+            "id": "shopify",
+            "label": "Shopify",
+            "icon": "assets/icons/shopify.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati"
+          },
+          {
+            "id": "zendesk",
+            "label": "Zendesk",
+            "icon": "assets/icons/zendesk.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Botmaker"
+          },
+          {
+            "id": "zapier",
+            "label": "Zapier",
+            "icon": "assets/icons/zapier.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati"
+          },
+          {
+            "id": "n8n",
+            "label": "n8n",
+            "icon": "assets/icons/n8n.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati; signature case study"
+          },
+          {
+            "id": "claude",
+            "label": "Claude",
+            "icon": "assets/icons/claude.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati \"Gemini and Claude\"; Independent"
+          },
+          {
+            "id": "anthropic",
+            "label": "Anthropic",
+            "icon": "assets/icons/anthropic.svg",
+            "source": "Brand mark for Claude"
+          },
+          {
+            "id": "google-gemini",
+            "label": "Google Gemini",
+            "icon": "assets/icons/google-gemini.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati \"Gemini and Claude\""
+          },
+          {
+            "id": "openai",
+            "label": "OpenAI",
+            "icon": "assets/icons/openai.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Gupshup \"OpenAI\" (neutral monogram, see assets/icons/CREDITS.md)"
+          },
+          {
+            "id": "mcp",
+            "label": "MCP (Model Context Protocol)",
+            "icon": "assets/icons/mcp.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Independent \"MCP/tool integrations\"; section 6 skills"
+          },
+          {
+            "id": "rag",
+            "label": "RAG / CAG",
+            "icon": "assets/icons/rag.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Independent \"RAG/CAG\"; section 6 skills"
+          },
+          {
+            "id": "agents",
+            "label": "AI agents",
+            "icon": "assets/icons/agents.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Independent \"multi-agent automations\", \"Personal Agents\""
+          },
+          {
+            "id": "postman",
+            "label": "Postman",
+            "icon": "assets/icons/postman.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): section 6 \"Integrations and APIs: ... Postman\""
+          },
+          {
+            "id": "itil",
+            "label": "ITIL / Agile",
+            "icon": "assets/icons/itil.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati, Gupshup \"following ITIL/Agile\""
+          },
+          {
+            "id": "redis",
+            "label": "Redis",
+            "icon": "assets/icons/redis.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): signature case study"
+          },
+          {
+            "id": "google-cloud",
+            "label": "Google Cloud (GCP Logs)",
+            "icon": "assets/icons/google-cloud.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Wati \"GCP Logs\"; signature case study"
+          },
+          {
+            "id": "sentry",
+            "label": "Sentry",
+            "icon": "assets/icons/sentry.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): signature case study"
+          },
+          {
+            "id": "cursor",
+            "label": "Cursor",
+            "icon": "assets/icons/cursor.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Independent \"AI composers (Cursor, Claude, Grok)\""
+          },
+          {
+            "id": "gnu-bash",
+            "label": "Shell / Bash",
+            "icon": "assets/icons/gnu-bash.svg",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text): Independent \"Shell\""
+          }
+        ],
+        "roles": [
+          {
+            "company": "Botmaker",
+            "company_ref": "botmaker",
+            "title": "Chatbot API Support; Partnerships Solution",
+            "start": "2021-10",
+            "end": "2022-06",
+            "dates_display": "Oct 2021 - Jun 2022",
+            "positions": [
+              {
+                "title": "Chatbot API Support",
+                "dates_display": "Oct 2021 - Feb 2022"
+              },
+              {
+                "title": "Partnerships Solution",
+                "dates_display": "Mar 2022 - Jun 2022"
+              }
+            ],
+            "summary": "Conversational AI chatbot support and partner REST API / CRM integrations on a SaaS platform.",
+            "tech": [
+              "rest-api",
+              "webhooks",
+              "crm",
+              "sql",
+              "mongodb",
+              "zendesk",
+              "whatsapp"
+            ],
+            "metrics": [],
+            "regions": [
+              "LATAM",
+              "EMEA",
+              "USA"
+            ],
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text); MongoDB per Career Metrics Dossier (Drive backup 1pIWlr...md, Dec 3, 2026) section 2.3"
+          },
+          {
+            "company": "Gupshup",
+            "company_ref": "gupshup",
+            "title": "Technical Solution LATAM",
+            "start": "2023-08",
+            "end": "2025-01",
+            "dates_display": "Aug 2023 - Jan 2025",
+            "summary": "Technical point of contact (SPOC) for enterprise B2B customers in LATAM/AMER on CPaaS and SaaS products.",
+            "engagement": "independent contractor (PJ)",
+            "tech": [
+              "nodejs",
+              "python",
+              "mysql",
+              "mongodb",
+              "rest-api",
+              "salesforce",
+              "zoho",
+              "hubspot",
+              "openai",
+              "meta",
+              "itil"
+            ],
+            "other_tech": [
+              "SOAP/RPC APIs",
+              "CDP implementations (SQL)",
+              "Azure",
+              "AWS",
+              "Atlassian"
+            ],
+            "metrics": [],
+            "regions": [
+              "LATAM",
+              "AMER",
+              "EMEA",
+              "APAC"
+            ],
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+          },
+          {
+            "company": "Wati",
+            "company_ref": "wati",
+            "title": "Product Support Engineer - AMER & EU",
+            "start": "2025-12",
+            "end": "2026-08",
+            "dates_display": "Dec 2025 - Aug 2026",
+            "summary": "Tier-2 Product Support Engineer for Wati's WhatsApp Business Solution Provider (BSP) platform: technical escalations, debugging and root-cause analysis.",
+            "tech": [
+              "nodejs",
+              "mongodb",
+              "rest-api",
+              "webhooks",
+              "whatsapp",
+              "meta",
+              "hubspot",
+              "zoho",
+              "shopify",
+              "salesforce",
+              "zapier",
+              "n8n",
+              "claude",
+              "google-gemini",
+              "itil",
+              "google-cloud",
+              "looker"
+            ],
+            "other_tech": [
+              "GCP Logs",
+              "Looker Studio",
+              "KCS"
+            ],
+            "metrics": [
+              {
+                "value": "Tier-2/3",
+                "label": "escalations across AMER & EU",
+                "display": "Tier-2/3 escalations across AMER & EU",
+                "source": "data/metrics.json key_impacts"
+              }
+            ],
+            "regions": [
+              "AMER",
+              "EU",
+              "EMEA",
+              "APAC"
+            ],
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+          },
+          {
+            "company": "Independent Solutions & AI Automation Consultant",
+            "company_ref": null,
+            "title": "Independent Solutions & AI Automation Consultant",
+            "start": "2026-09",
+            "end": null,
+            "dates_display": "Sep 2026 - Present",
+            "summary": "Scoped technical architecture and personal agentic workflows for remote B2B and B2C engagements.",
+            "tech": [
+              "python",
+              "nodejs",
+              "gnu-bash",
+              "sql",
+              "mongodb",
+              "rest-api",
+              "webhooks",
+              "rag",
+              "agents",
+              "mcp",
+              "claude",
+              "cursor"
+            ],
+            "other_tech": [
+              "Speech-to-Text/Voice",
+              "AI composers (Cursor, Claude, Grok)"
+            ],
+            "metrics": [],
+            "regions": [
+              "Global (AMER, EMEA and LATAM)"
+            ],
+            "display_note": "Included because the layout brief asks for it. Thiago's resume rule (Dec 14-15, 2026) keeps only hired roles, and he removed this role from LinkedIn on Dec 15, so hide it on any resume-style view unless he approves.",
+            "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+          }
+        ],
+        "signature_case_study": {
+          "text": "Built an asynchronous buffering layer (Node.js, Redis, n8n webhooks) and an AI-first log triage copilot (Python, Node.js, Claude/Gemini APIs, GCP Logs, Sentry) for WhatsApp Cloud API webhooks.",
+          "metrics": [
+            {
+              "value": "40%",
+              "label": "MTTR reduction",
+              "display": "40% MTTR reduction (N8N + LLM log parser for WhatsApp Cloud API)",
+              "source": "data/metrics.json key_impacts"
+            },
+            {
+              "value": "about 40%",
+              "label": "MTTR reduction",
+              "display": "about 40% MTTR reduction",
+              "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text); section 11 says to use \"about 40%\""
+            }
+          ],
+          "caveat": "No baseline, period, employer or ticket volume is stated for the MTTR figure (Master doc section 11).",
+          "tech": [
+            "nodejs",
+            "redis",
+            "n8n",
+            "webhooks",
+            "python",
+            "claude",
+            "google-gemini",
+            "google-cloud",
+            "sentry",
+            "whatsapp"
+          ],
+          "source": "Google Doc \"Thiago Gusmao - Career Master\" (id 1BuNc-B9VgI2snTkYlS8oFWM4bYsAMTJ8rR883TfoNAA), section 5 Experience (approved Dec 14, 2026 LinkedIn text)"
+        }
+      }
+    ]
+  },
+  "backgrounds": {
+    "reuse": [
+      "assets/airpod_layout.jpeg",
+      "assets/iphone_layout.jpeg",
+      "assets/iphone_layout-2.jpeg",
+      "assets/macbook-layout.jpeg",
+      "assets/vision-pro_style-dashboard_stats-specs_inner_template.jpeg"
+    ],
+    "note": "Existing device-frame images reused; no new background images added."
+  },
+  "excluded": [
+    "Compensation figures (not needed for the showcase).",
+    "End-client and customer names from role and case work.",
+    "Unverified LinkedIn About claims (\"1000+ businesses\", \"30+ systems\", \"30+ markets\") per Master doc section 11."
+  ]
+}
